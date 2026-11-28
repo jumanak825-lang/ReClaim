@@ -2,6 +2,10 @@
 
 AI-powered lost-and-found recovery network. Start with [docs/00_START_HERE.md](docs/00_START_HERE.md).
 
+## Project walkthrough
+
+[![ReClaim project walkthrough](https://img.youtube.com/vi/ceXSwEXKnu4/hqdefault.jpg)](https://youtu.be/ceXSwEXKnu4)
+
 | Path | What |
 |---|---|
 | [apps/api](apps/api) | FastAPI backend on PostgreSQL with an outbox worker: PayPal Sandbox checkout with verified webhooks (local mock without credentials), signed Zapier events, AI extraction through an OpenAI-compatible chat API (the demo runs a Qwen vision model on Groq) with a keyword fallback. See its README for setup, the endpoint walkthrough and the demo-day runbook. |
